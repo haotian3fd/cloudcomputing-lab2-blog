@@ -1,0 +1,34 @@
+# NexT configuration for the lab blog.
+scheme: Muse
+darkmode: false
+
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  archives: /archives/ || fa fa-archive
+
+menu_settings:
+  icons: true
+  badges: false
+
+sidebar:
+  position: left
+  display: post
+
+social:
+  GitHub: https://github.com/haotian3fd || fab fa-github
+
+social_icons:
+  enable: true
+  icons_only: false
+  transition: false
+
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 3
+
+footer:
+  powered: true
